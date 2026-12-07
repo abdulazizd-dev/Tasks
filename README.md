@@ -6,7 +6,10 @@ C tilida yechilgan masalalar to'plami. O'rganish jarayonida yozilgan kodlar shu 
 - FILE_h — fayllar bilan ishlash (stdio.h: fopen, fgets, fclose)
 - string_h — satrlar bilan ishlash (string.h: strlen va boshqalar)
 - struct_h — struktura (struct) masalalari
--..........
+- Arrays — massivlar
+- 2 olch. massiv — ikki o'lchamli massivlar
+- Funksiya — funksiyalar
+- Pointer — ko'rsatkichlar (pointer)
 
 ## Misol
 
